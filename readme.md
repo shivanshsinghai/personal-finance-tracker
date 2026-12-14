@@ -58,7 +58,6 @@ source venv/bin/activate
 python app.py
 ```
 
-> Replace `personal_finance_calculator.py` with your actual file name. On macOS/Linux you may need `python3` instead of `python`.
 
 ---
 
